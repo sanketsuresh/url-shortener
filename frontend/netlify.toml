@@ -2,11 +2,8 @@
   publish = "build"
   command = "npm run build"
 
-[build.environment]
-  NODE_VERSION = "18"
-
 [[redirects]]
   from = "/*"
-  to = "/index.html"
-  status = 200
-  force = false
+  to = "https://url-shortener-sooty-five.vercel.app/:splat"
+  status = 301
+  force = true

@@ -6,7 +6,6 @@ import {
   ChevronDown,
   Clock3,
   Link2,
-  LoaderCircle,
   LogOut,
   Moon,
   MousePointerClick,

@@ -1,6 +1,6 @@
 import React, { useEffect, useState } from 'react';
 import { GoogleLogin, type CredentialResponse } from '@react-oauth/google';
-import { Activity, ArrowRight, Eye, EyeOff, Link2, MousePointer2 } from 'lucide-react';
+import { Activity, ArrowRight, Eye, EyeOff, MousePointer2 } from 'lucide-react';
 import { Link, useNavigate } from 'react-router-dom';
 import { getErrorMessage } from '../api/errors';
 import { wakeBackend } from '../api/client';

@@ -1,6 +1,10 @@
 {
   "rewrites": [
     {
+      "source": "/((?!login|signup|dashboard|analytics|expired|not-found|static|api)[^/.]+)",
+      "destination": "https://url-shortener-1-ihm8.onrender.com/$1"
+    },
+    {
       "source": "/(.*)",
       "destination": "/index.html"
     }
